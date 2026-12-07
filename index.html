@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurum Malia — Fine Jewelry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="brand">AURUM <span>MALIA</span></div>
+    <button class="cart-btn" onclick="toggleCart()">
+      Keranjang (<span id="cart-count">0</span>)
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <p class="subtitle">KOLEKSI EKSKLUSIF 2026</p>
+    <h1>Kilau Abadi dalam Setiap Detail</h1>
+    <p class="desc">Perhiasan emas asli dan berlian pilihan yang dirancang khusus untuk menyempurnakan momen berharga Anda.</p>
+    <a href="#katalog" class="btn-gold">Lihat Koleksi</a>
+  </section>
+
+  <!-- Filter Kategori -->
+  <section id="katalog" class="katalog-section">
+    <h2>Koleksi Pilihan</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" onclick="filterProduk('semua', this)">Semua</button>
+      <button class="filter-btn" onclick="filterProduk('cincin', this)">Cincin</button>
+      <button class="filter-btn" onclick="filterProduk('kalung', this)">Kalung</button>
+      <button class="filter-btn" onclick="filterProduk('gelang', this)">Gelang</button>
+      <button class="filter-btn" onclick="filterProduk('anting', this)">Anting</button>
+    </div>
+
+    <!-- Daftar Produk -->
+    <div class="produk-grid" id="produk-list"></div>
+  </section>
+
+  <!-- Modal Keranjang Belanja -->
+  <div id="cart-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Keranjang Belanja</h3>
+        <span class="close-btn" onclick="toggleCart()">&times;</span>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="total-row">
+          <span>Total Estimasi:</span>
+          <strong id="cart-total">Rp 0</strong>
+        </div>
+        <button class="btn-checkout" onclick="checkoutWA()">Pesan via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 <strong>Aurum Malia Jewelry</strong>. Kemewahan dalam Kesederhanaan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
